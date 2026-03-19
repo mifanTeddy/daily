@@ -1,4 +1,7 @@
-import { Pool, type PoolClient } from "pg";
+import pg from "pg";
+const { Pool } = pg;
+type Pool = InstanceType<typeof pg.Pool>;
+type PoolClient = pg.PoolClient;
 
 import type { ArticleStore } from "../store.js";
 import type { ArticleRecord } from "../types.js";
